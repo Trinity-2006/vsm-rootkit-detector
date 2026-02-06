@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vsm-rootkit-detector"
+version = "0.1.0"
+description = "VSM Rootkit Detection Tool (Educational Linux Security Project)"
+requires-python = ">=3.8"
+
+dependencies = [
+    "psutil"
+]
+
+[project.scripts]
+vsm-rootkit = "rootkit_detector.cli:main"

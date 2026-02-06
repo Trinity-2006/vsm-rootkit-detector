@@ -1,0 +1,2 @@
+[console_scripts]
+vsm-rootkit = rootkit_detector.cli:main
