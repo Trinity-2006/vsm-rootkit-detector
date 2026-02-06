@@ -4,13 +4,24 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vsm-rootkit-detector"
-version = "0.1.0"
+version = "0.1.1"
 description = "VSM Rootkit Detection Tool (Educational Linux Security Project)"
+readme = "README.md"
 requires-python = ">=3.8"
+license = { text = "MIT" }
+
+authors = [
+  { name = "Vaishnavi S", email = "vaishanvi@example.com" },
+  { name = "Spoorthi", email = "spoorthi@example.com" },
+  { name = "Midarsha S", email = "midarsha@example.com" }
+]
 
 dependencies = [
     "psutil"
 ]
+
+[project.urls]
+Homepage = "https://github.com/Trinity-2006/vsm-rootkit-detector"
 
 [project.scripts]
 vsm-rootkit = "rootkit_detector.cli:main"

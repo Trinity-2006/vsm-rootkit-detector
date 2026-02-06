@@ -13,6 +13,11 @@ def main():
     parser = argparse.ArgumentParser(
         description="Educational Linux Rootkit Detection Tool"
     )
+    parser.add_argument(
+    "--version",
+    action="version",
+    version="VSM Rootkit Detector v0.1.1\nDeveloped by Midarsha S, Vaishnavi S, Spoorthi"
+)
     parser.add_argument("--repeats", type=int, default=3)
     parser.add_argument("--delay", type=int, default=1)
 
